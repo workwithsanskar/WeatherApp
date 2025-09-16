@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="main-container" >
+      <header class="input-container">
+        <!-- <label for="city-input">Enter city:</label> -->
+        <input
+          class="city-input"
+          type="text"
+          name="city"
+          id="city-input"
+          title="Enter city name"
+          placeholder="Enter city name"
+        />
+        <button class="search-btn">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+      </header>
+      <section class="weather-info"> 
+        <div class="location-date-container">
+          <div class="location">
+            <i class="fa-solid fa-location-dot fa-lg"></i>
+            <h4 class="country-txt">Nagpur</h4>
+          </div>
+          <h5 class="current-date-txt regular-txt">Wed, 07 Aug</h5>
+        </div>
+        <div class="weather-summary-container">
+          <img src="assets/weather/clouds.svg" class="weather-summary-img" alt="weather"/>
+          <div class="weather-summary-info">
+            <h1 class="temp-txt">26 ℃</h1>
+            <h3 class="condition-txt regular-txt">Clouds</h3>
+          </div>
+        </div>
+
+        <div class="weather-conditions-container">
+          <div class="condition-item">
+            <i class="fa-solid fa-droplet"></i>
+            <div class="condition-info">
+              <h5 class="regular-txt">Humidity</h5>
+              <h5 class="humidity-value-txt">55%</h5>
+            </div>
+          </div>
+          <div class="condition-item">
+            <i class="fa-solid fa-wind"></i>
+            <div class="condition-info">
+              <h5 class="regular-txt">Wind Speed</h5>
+              <h5 class="wind-value-txt">2 m/s</h5>
+            </div>
+          </div>
+        </div>
+
+        <div class="forecast-items-container">
+          <div class="forecast-item">
+          <h5 class="forecast-item-date regular-txt">05 Aug</h5>
+          <img src="assets/weather/thunderstorm.svg" alt="" class="forecast-item-img">
+          <h5 class="forecast-item-temp">26 ℃</h5>
+          </div>
+          <div class="forecast-item">
+          <h5 class="forecast-item-date regular-txt">05 Aug</h5>
+          <img src="assets/weather/thunderstorm.svg" alt="" class="forecast-item-img">
+          <h5 class="forecast-item-temp">26 ℃</h5>
+          </div>
+          <div class="forecast-item">
+          <h5 class="forecast-item-date regular-txt">05 Aug</h5>
+          <img src="assets/weather/thunderstorm.svg" alt="" class="forecast-item-img">
+          <h5 class="forecast-item-temp">26 ℃</h5>
+          </div>
+          <div class="forecast-item">
+          <h5 class="forecast-item-date regular-txt">05 Aug</h5>
+          <img src="assets/weather/thunderstorm.svg" alt="" class="forecast-item-img">
+          <h5 class="forecast-item-temp">26 ℃</h5>
+          </div>
+          <div class="forecast-item">
+          <h5 class="forecast-item-date regular-txt">05 Aug</h5>
+          <img src="assets/weather/thunderstorm.svg" alt="" class="forecast-item-img">
+          <h5 class="forecast-item-temp">26 ℃</h5>
+          </div>
+        </div>
+      </section>
+  <section class="search-city section-message" style="display: none;">
+    <img class="message-img" src="assets/message/search-city.png" alt="">
+     <div>
+<h1>Search City</h1>
+<h4 class="regular-txt">Find out the weather conditions of the city</h4>
+     </div>
+  </section>
+   <section class="not-found section-message" style="display: none;">
+    <img src="assets/message/not-found.png" alt="">
+     <div>
+<h1>Search City</h1>
+<h4 class="regular-txt">Find out the weather conditions of the city</h4>
+     </div>
+  </section>
+    </main>
+
+    <script src="script.js"></script>
+    <script
+      src="https://kit.fontawesome.com/e1eeff94e9.js"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
